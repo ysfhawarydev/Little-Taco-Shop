@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This page for Taco shop contact">
+    <meta name="keywords" content="Taco, Shop,The Little, The Little Taco Shop, Contact us">
+    <meta name="auther" content="Youssef Elhawary">
+    <meta name="robots" content="follow, index, imageindex, archive">
+    <title>Contact Us-LTS</title>
+    <link rel="icon" href="tacos-icon-design-free-png.webp">
+    <style>
+        body{
+            min-height: 100vh;
+            max-width: 570px;
+            margin: 0 auto;
+            padding: 10px;
+            border-left: 1px solid gray;
+            border-right: 1px solid gray;
+        }
+        table, tr, th, td, caption {
+            border: 1px solid gray;
+            font-family: 'Courier New', Courier, monospace;
+            border-collapse: collapse;
+            padding: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <article id="Contact Us">
+        <h1>Contact Us</h1>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/#About LTS">About LTS</a></li>
+                <li><a href="/#Our Menu">Our Menu</a></li>
+                <li><a href="hours.html">Store Hours</a></li>
+            </ul>
+        </nav>
+        <figure>
+            <img src="A lot of_Tacos.jpeg" alt="Little Taco Shop Tacos" height="200" width="300"
+            title="Little Taco Shop Tacos">
+            <figcaption>
+                Little Taco Shop Tacos
+            </figcaption>
+        </figure>
+        <h2>Our Contact Form</h2>
+        <form action="https://httpbin.org/get" method="get">
+            <fieldset>
+                <legend>Send Us A Message</legend>
+                <p>
+                    <label for="Name">Name</label>
+                    <input type="text" name="Name" id="Name" placeholder="your name"
+                    autocomplete="on" required>
+                </p>
+                <p>
+                    <label for="Email">Email</label>
+                    <input type="email" name="Email" id="Email" placeholder="your email"
+                    autocomplete="on" required>
+                </p>
+                <p>
+                    <label for="message">Your Message:</label>
+                    <br>
+                    <textarea name="message" id="message" placeholder=
+                    "Type your message here" cols="30" rows="10"></textarea>
+                </p>
+            </fieldset>
+            <button type="submit">Send</button>
+            <button type="reset">Reset</button>
+        </form>
+        <h2>Our Location</h2>
+        <address>555 Taco Temptation Lane, suite T <br>Kansas City, MO 55555-5555</address>
+        <p>Phone: <a href="tel:">555-555-5555</a></p>
+        <a href="#">Back to Top</a>
+        <br>
+        <p>Copyright &copy; The Little Taco Shop</p>
+    </article>
+</body>
+</html>
